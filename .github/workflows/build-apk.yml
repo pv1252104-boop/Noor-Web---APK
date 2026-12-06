@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extract project
-        run: unzip -o noor_web_apk_v1.zip -x ".github/*"
+        run: unzip -o noor_web_apk_v2.zip -x ".github/*"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
