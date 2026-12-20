@@ -11,8 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extract project
-        run: unzip -o "noor_web_apk_v6.zip
-        " -x ".github/*"
+        run: unzip -o "noor_web_apk_v6.zip" -x ".github/*"
+        
         
         
       
